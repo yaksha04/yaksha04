@@ -94,3 +94,27 @@ Also see the [GuardOps sandbox demo](https://github.com/yaksha04/guardops-sandbo
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux%20Shell-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+## 💼 Experience
+
+| Role | Organization | When |
+| --- | --- | --- |
+| MLOps / LLMOps Engineer Intern | Chirpstack LLP – Warble Cloud | Apr 2026 – Present |
+| DevOps / SRE Engineer Intern | Business Curative | Sep 2025 – Mar 2026 |
+| Software Engineer Intern – AIOps | Intello Labs | Jul – Aug 2025 |
+| DevOps Intern | Xebia | Jul – Aug 2025 |
+
+- **Warble Cloud:** owned the LLMOps lifecycle on AWS (MLflow experiment tracking, ALB blue/green inference routing for Gemini and Claude) and built a GitHub Actions A/B benchmarking + hallucination-detection pipeline with release gates that block deploys below quality thresholds.
+- **Business Curative:** provisioned multi-tier AWS infrastructure with Terraform, built GitHub Actions pipelines for 8+ engineers, defined SLO/SLI alerting, and drove a DORA metrics review that improved MTTR by 30%.
+- **Intello Labs:** integrated Isolation Forest anomaly detection into Linux CI/CD pipelines and deployed Prometheus + Grafana observability.
+- **Xebia:** configured Jenkins multi-stage CI/CD with GitFlow and containerized services with multi-stage Dockerfiles and a Trivy CVE scanning gate.
+
+## 🎓 Education
+
+**B.Tech, CSE (Cloud Engineering & DevOps Automation)**, SRM University Delhi-NCR · 2023 – 2027 · CGPA 7.99
+
+**Certification:** Microsoft Certified: Azure Fundamentals (AZ-900)
+
+## ▶️ YouTube: Beyond Cloud with Yaksha
+
+I teach tech from beginner to pro on **[Beyond Cloud with Yaksha](https://www.youtube.com/@beyondcloudwithYaksha)**: DevOps, Cloud, AI Infra, SRE, Forward Deployed Engineering (FDE), and Agentic AI, plus my own takes on new tech.
