@@ -1,14 +1,11 @@
-<h1 align="center">Hi, I'm Yaksha Tikoria 👋</h1>
+# Yaksha Tikoria
 
-<p align="center">
-  <b>DevOps &amp; MLOps Engineer</b> · Final-year B.Tech CSE (Cloud Engineering &amp; DevOps Automation) student at SRM University Delhi-NCR
-</p>
+**DevOps & MLOps Engineer | Cloud & DevOps | MLOps / LLMOps | Agentic AI**
 
-<p align="center">
-  <a href="https://guardops-yaksha04.onrender.com"><img src="https://img.shields.io/badge/GuardOps-Live%20Demo-46E3B7?style=flat-square" alt="GuardOps live demo" /></a>
-  <a href="https://www.youtube.com/@beyondcloudwithYaksha"><img src="https://img.shields.io/badge/YouTube-Beyond%20Cloud%20with%20Yaksha-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube channel" /></a>
-  <a href="https://www.linkedin.com/in/yaksha"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yakshatikoria4@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yaksha)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yaksha04)
+[![YouTube](https://img.shields.io/badge/Beyond%20Cloud%20with%20Yaksha-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@beyondcloudwithYaksha)
 
 ## About me
 
