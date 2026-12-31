@@ -1,4 +1,4 @@
-<h1 align="center">Yaksha Tikoria</h1>
+<h1 align="center">Yaksha</h1>
 
 <p align="center"><b>DevOps &amp; MLOps Engineer · Cloud &amp; DevOps · LLMOps · Agentic AI</b></p>
 
