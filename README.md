@@ -45,3 +45,52 @@ Also see the [GuardOps sandbox demo](https://github.com/yaksha04/guardops-sandbo
 | 📈 **SRE, Observability & Linux** | [AI-System-Monitor](https://github.com/yaksha04/AI-System-Monitor) · [uptime-monitor](https://github.com/yaksha04/uptime-monitor) · [linux-toolkit](https://github.com/yaksha04/linux-toolkit) · [linux-log-archiver](https://github.com/yaksha04/linux-log-archiver) |
 | 📚 **Learning notes & practice** | [devops_fundamentals](https://github.com/yaksha04/devops_fundamentals) · [mlops_track](https://github.com/yaksha04/mlops_track) · [GenAi_revision](https://github.com/yaksha04/GenAi_revision) · [networking](https://github.com/yaksha04/networking) · [all_about_APIs](https://github.com/yaksha04/all_about_APIs) · [system_design](https://github.com/yaksha04/system_design) · [30days_DSA_Devops_challenge](https://github.com/yaksha04/30days_DSA_Devops_challenge) · [python-DSA-self-learning](https://github.com/yaksha04/python-DSA-self-learning) |
 | 🌐 **Web & data projects** | [Portfolio](https://github.com/yaksha04/Portfolio) · [university-management-dashboard-](https://github.com/yaksha04/university-management-dashboard-) · [IPL_analysis_project](https://github.com/yaksha04/IPL_analysis_project) |
+
+## 🧰 Tech stack
+
+**Cloud & IaC**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat-square&logo=amazonwebservices&logoColor=white)
+
+**DevOps / GitOps**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git%20%2F%20GitFlow-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Observability & SRE**
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white)
+![DORA](https://img.shields.io/badge/DORA%20Metrics-4B5563?style=flat-square)
+![SLO/SLI](https://img.shields.io/badge/SLO%2FSLI-4B5563?style=flat-square)
+
+**DevSecOps**
+
+![OPA](https://img.shields.io/badge/OPA%20Policy%20Gates-7D9199?style=flat-square&logo=openpolicyagent&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white)
+![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=flat-square&logo=dependabot&logoColor=white)
+![RBAC](https://img.shields.io/badge/RBAC%20%26%20Least--Privilege%20IAM-4B5563?style=flat-square)
+
+**LLMOps / MLOps**
+
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=claude&logoColor=white)
+![Prompt Versioning](https://img.shields.io/badge/Prompt%20Versioning-4B5563?style=flat-square)
+![A/B Benchmarking](https://img.shields.io/badge/A%2FB%20Benchmarking-4B5563?style=flat-square)
+
+**Programming**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux%20Shell-FCC624?style=flat-square&logo=linux&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
