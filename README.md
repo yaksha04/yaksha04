@@ -121,3 +121,10 @@ Also see the [GuardOps sandbox demo](https://github.com/yaksha04/guardops-sandbo
 ## ▶️ YouTube: Beyond Cloud with Yaksha
 
 I teach tech from beginner to pro on **[Beyond Cloud with Yaksha](https://www.youtube.com/@beyondcloudwithYaksha)**: DevOps, Cloud, AI Infra, SRE, Forward Deployed Engineering (FDE), and Agentic AI, plus my own takes on new tech.
+
+## 📫 Let's connect
+
+- **LinkedIn:** [linkedin.com/in/yaksha](https://www.linkedin.com/in/yaksha)
+- **YouTube:** [Beyond Cloud with Yaksha](https://www.youtube.com/@beyondcloudwithYaksha)
+- **Email:** [yakshatikoria4@gmail.com](mailto:yakshatikoria4@gmail.com)
+- **Flagship project:** [GuardOps live portal](https://guardops-yaksha04.onrender.com)
